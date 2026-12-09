@@ -1,7 +1,8 @@
 # Strategic Discovery Map (Module 1)
 
 ## Responses
-- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** . High Engineering Cost, Tiny Audience
+- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** .
+High Engineering Cost, Tiny Audience
 Smart Bottle Sync - Not sure if there are any early users that will own a $70 Bluetooth bottle. Is this even worth doing in the first round? 
 Apple Watch / Wear OS Apps: Building, testing, and maintaining a separate wearable binary doubles surface area. Home-screen widgets on the phone solve 95% of the "log without opening the app" use case in a fraction of the time.
 
